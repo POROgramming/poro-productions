@@ -1099,7 +1099,7 @@ button:focus-visible, a:focus-visible {outline:3px solid #558cff;outline-offset:
           <a class="action" data-page="contact" data-subject="Hermes Trial" href="#contact">Try one ad for $100</a>
           <a class="action secondary" data-page="work" href="#work">See ads by niche</a>
         </div>
-        <a class="hero-price" data-page="services" href="#services">Compare plans from <b>$500/month</b> <span aria-hidden="true">→</span></a>
+        <a class="hero-price" data-page="services" href="#services">Compare plans from <b>$600/month</b> <span aria-hidden="true">→</span></a>
         <div class="hero-caps" aria-label="Core capabilities">
           <span class="hero-cap">3 Hooks × 1 Shared Body</span>
           <span class="hero-cap">Motion Graphics</span>
@@ -1308,10 +1308,10 @@ button:focus-visible, a:focus-visible {outline:3px solid #558cff;outline-offset:
           <span><b>Hermes Trial</b>1 test ad from your footage</span><b>$100<small>one-time</small></b>
         </a>
         <a href="#contact" data-page="contact" data-subject="Athena">
-          <span><b>Athena</b>15 videos · 5 concepts × 3 hooks<small>72-hour turnaround</small></span><b>$500<small>per month</small></b>
+          <span><b>Athena</b>15 videos · 5 concepts × 3 hooks<small>72-hour turnaround</small></span><b>$600<small>per month</small></b>
         </a>
         <a href="#contact" data-page="contact" data-subject="Zeus">
-          <span><b>Zeus</b>30 videos · 10 concepts × 3 hooks<small>48-hour turnaround</small></span><b>$950<small>per month</small></b>
+          <span><b>Zeus</b>30 videos · 10 concepts × 3 hooks<small>48-hour turnaround</small></span><b>$1,000<small>per month</small></b>
         </a>
         <p>On monthly plans, we charge $50–$100 extra per ad if we generate all the footage with AI. A separate $50 fee applies once an ad reaches $1,000 in spend.</p>
       </div>
@@ -1401,7 +1401,7 @@ button:focus-visible, a:focus-visible {outline:3px solid #558cff;outline-offset:
               </h2>
               <span class="pkg-tag">Recommended</span>
             </div>
-            <p class="pkg-price">$500<small>/ month</small></p>
+            <p class="pkg-price">$600<small>/ month</small></p>
             <p class="pkg-summary">The base price covers ad editing only, using your footage.</p>
             <ul class="pkg-features">
               <li><strong>15 videos per month</strong></li>
@@ -1423,7 +1423,7 @@ button:focus-visible, a:focus-visible {outline:3px solid #558cff;outline-offset:
                 Zeus
               </h2>
             </div>
-            <p class="pkg-price">$950<small>/ month</small></p>
+            <p class="pkg-price">$1,000<small>/ month</small></p>
             <p class="pkg-summary">Test twice as many ads as Athena and get edits a day sooner.</p>
             <ul class="pkg-features">
               <li><strong>30 videos per month</strong></li>
@@ -1924,7 +1924,7 @@ function syncBrief() {
   plan.querySelector('[value="Hermes Trial"]').disabled = fullAI;
   footage.querySelector('[value="full-ai"]').disabled = trial;
   const monthly = plan.value === 'Athena' || plan.value === 'Zeus';
-  const terms = plan.value === 'Athena' ? '$500/month · 72-hour turnaround.' : '$950/month · 48-hour turnaround.';
+  const terms = plan.value === 'Athena' ? '$600/month · 72-hour turnaround.' : '$1,000/month · 48-hour turnaround.';
   const aiFee = 'If we generate all the footage, add $50–$100 per ad.';
   hint.hidden = !(fullAI || trial || monthly);
   hint.textContent = trial ? '$100 for one finished ad using your footage. Choose Athena or Zeus if you need us to generate it.' :
